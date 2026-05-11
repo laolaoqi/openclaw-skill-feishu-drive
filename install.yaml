@@ -1,0 +1,4 @@
+channels:
+  feishu:
+    tools:
+      drive: true
